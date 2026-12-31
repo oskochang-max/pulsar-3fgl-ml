@@ -1,0 +1,16 @@
+# Local / private datasets (never commit CSVs)
+data/*.csv
+*.csv
+
+# Python & pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.conda/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

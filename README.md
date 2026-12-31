@@ -1,4 +1,5 @@
 # Fermi-LAT 3FGL Pulsar Classification & First-Order Optimizer Benchmark
+![CI](https://github.com/oskochang-max/pulsar-3fgl-ml/actions/workflows/ci.yml/badge.svg)
 
 A zero-leakage, from-scratch machine learning pipeline built to classify **Pulsar** vs. **Non-Pulsar** gamma-ray sources in the **Fermi-LAT 3FGL** catalog (`n = 1,904`, ~8.7% positive class). Beyond classification metrics, this repository provides a **same-objective, wall-clock benchmark** of custom NumPy first-order optimizers (`Batch GD`, `SGD`, `Mini-batch SGD`, `Momentum`, `Adam`, and `AdamW`) validated against an exact `L-BFGS-B` convex reference and automated finite-difference gradient checks.
 
